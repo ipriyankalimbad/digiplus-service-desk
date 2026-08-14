@@ -1,0 +1,38 @@
+[
+  {
+    "title": "VPN Authentication Troubleshooting",
+    "category": "NETWORK",
+    "source": "DigiPlus Knowledge Base",
+    "content": "Users may fail to authenticate to the VPN due to expired passwords, incorrect MFA, or misconfigured VPN client settings. Steps: 1) Verify user credentials and expiration. 2) Check MFA device status and logs. 3) Ensure VPN client version is supported and configuration matches server. 4) Inspect VPN server logs for authentication errors and IP restrictions. 5) Confirm account status in the identity provider."
+  },
+  {
+    "title": "Account Lockout and Password Reset",
+    "category": "ACCESS",
+    "source": "DigiPlus Knowledge Base",
+    "content": "Account lockouts often occur after repeated failed login attempts or policy enforcement. Steps: 1) Confirm the user identity and reason for lockout. 2) Check central directory (AD) lockout status and reset if appropriate. 3) Walk the user through a password reset with secure verification. 4) Verify cached credentials on user devices (e.g., Windows credential manager) that may trigger repeated failures."
+  },
+  {
+    "title": "Database Connection Failures",
+    "category": "DATABASE",
+    "source": "DigiPlus Knowledge Base",
+    "content": "Applications may be unable to connect to the database due to network issues, wrong credentials, or max connections. Steps: 1) Check DB server availability and port reachability. 2) Validate connection string and credentials. 3) Review DB server resource usage and connection limits. 4) Inspect recent schema or credential changes. 5) Check application logs for stack traces and retry behavior."
+  },
+  {
+    "title": "Email Synchronization Problems",
+    "category": "EMAIL",
+    "source": "DigiPlus Knowledge Base",
+    "content": "Users reporting missing or delayed email sync could be due to IMAP/Exchange configuration, throttling, or local client issues. Steps: 1) Verify server-side mail queue and delivery logs. 2) Confirm client sync settings and credentials. 3) Check for known service outages with the email provider. 4) Reproduce with webmail to isolate client vs server."
+  },
+  {
+    "title": "Software Installation Failure",
+    "category": "SOFTWARE",
+    "source": "DigiPlus Knowledge Base",
+    "content": "Installation failures can be caused by missing prerequisites, permissions, or corrupt installers. Steps: 1) Check system requirements and prerequisites. 2) Run installer as administrator and capture logs. 3) Inspect disk space and antivirus interference. 4) If portable, try alternative installation methods or repair options."
+  },
+  {
+    "title": "Hardware Disk Failure Symptoms",
+    "category": "HARDWARE",
+    "source": "DigiPlus Knowledge Base",
+    "content": "Symptoms of disk failure include slow IO, repeated errors in system logs, or unreadable files. Steps: 1) Check SMART status and system logs. 2) Back up critical data immediately. 3) Run vendor diagnostics. 4) Plan for hardware replacement and restore from backups."
+  }
+]

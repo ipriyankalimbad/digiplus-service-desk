@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic>=2.0
+pydantic-settings
+python-dotenv
+google-genai
+sentence-transformers
+faiss-cpu
